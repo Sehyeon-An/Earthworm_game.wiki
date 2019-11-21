@@ -11,5 +11,6 @@ https://drive.google.com/file/d/1TyUyehG69OSr1XcnZLVSJY7DtHFpPlj3/view?usp=shari
 
 2번째 회의 내용은 다음과 같다.  
 우선 게임이 진행되는 기본 틀인 Map을 완성하였고 원활한 게임의 실행을 위해 크기를 조정해가는 과정이 있었다. 이에 더하여 게임의 난이도를 선택하는데 있어 기존의 scanf로 숫자를 입력 받는 방식에서 1-5까지의 숫자 버튼을 선택하는 방식으로 변경하였다. 지렁이를 키우는 알고리즘에 대한 토의를 하였다.
+https://drive.google.com/file/d/1EHLo2nusYiObwCidmjPgCHuxTfePSrMT/view?usp=sharing
 
 ![](https://drive.google.com/open?id=1TyUyehG69OSr1XcnZLVSJY7DtHFpPlj3)
